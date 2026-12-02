@@ -641,6 +641,25 @@ img {
   object-fit: cover;
 }
 
+// Vimeo hover preview (src/scripts/components/work-previews.js): a 16:9
+// player cropped to cover the card, like object-fit: cover.
+.work-video {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  container-type: size;
+
+  iframe {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: max(100%, 100cqh * 16 / 9);
+    height: max(100%, 100cqw * 9 / 16);
+    border: 0;
+    transform: translate(-50%, -50%);
+  }
+}
+
 // Sprite sheet frames (src/scripts/components/hero-reel.js).
 .sheet {
   position: absolute;
