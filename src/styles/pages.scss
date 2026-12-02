@@ -381,10 +381,6 @@ summary::-webkit-details-marker {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
 
-  .media {
-    aspect-ratio: 416 / 308;
-  }
-
   @media #{$mobile} {
     gap: 8px;
   }
@@ -682,14 +678,6 @@ body[data-page='contact'] .location + section .body-copy > p {
 .creative-gallery {
   display: grid;
   gap: 24px;
-
-  > .media {
-    aspect-ratio: 1296 / 864;
-
-    @media #{$mobile} {
-      aspect-ratio: 3 / 2;
-    }
-  }
 
   .media > img {
     object-fit: cover;
